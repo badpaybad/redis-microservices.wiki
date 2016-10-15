@@ -1,0 +1,11 @@
+The basic ideas:
+- use redis as center server pubsub and message queue.
+- type of object will become an channel in redis
+- every change for object will published to subcribers to process
+- worker (process business) work as the chain in factory
+- work follow of states object become sequence of type's object
+
+https://docs.google.com/drawings/d/1rAMfQY7fXZZ9ruFOtdXPMZH7N_TKJodV5hx2Z4iOpbM/pub?w=960&h=720
+
+
+
